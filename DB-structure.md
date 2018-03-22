@@ -1,8 +1,12 @@
-This page describes the database structure of the GWAP Enabler. The `gwap-enabler-db` database is a relational MySQL database and its data model is shown in the following picture. 
+This page describes the database structure of the GWAP Enabler. 
+The `gwap-enabler-db` database is a relational MySQL database and its data model is shown in the picture below. 
+The detailed documentation of each table and their fields is contained in [this file](tbc).
+
+The database is made of 13 tables, which belong to three main groups:
+* Game data: `resource`, `resource_has_topic` and `topic`; those tables contain the data linking problem information; they are filled according to the purpose of the specific GWAP built on top of the enabler.
+* Game customization: `configuration` and `badge`; those tables can be customized in relation to the desired game behaviour (_configuration_ to change the GWAP parameters and _badge_ to change the badges given to the players in the game).
+* Game internals: `user`, `user_has_badge`, `user_reputation`, `leaderboard`, `round`, `level`, `logging` and `true_response`; the other tables are automatically filled during the gameplay and do not need to be modified; you are of course free to adapt anything at your will, but be aware that altering those tables will require also modifying the code.
 
 ![Picture of the DB structure](https://github.com/STARS4ALL/gwap-enabler/blob/master/Db/gwap-enabler-db.png)
 
-The database is made of 13 tables. There are tables to represent the linked data triple: resource, resource_has_topic and topic. There are tables representing the game: round, level and true_response. There are tables for the leaderboard, the badges, the players and their reputation: leaderboard, badge, user, user_has_badge and user_reputation. 
-Finally, there are a configuration table and a logging table.
-Below you can find a short description for each table and its schema definition.
-The meaning of the columns is as follows…
+
