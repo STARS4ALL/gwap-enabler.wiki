@@ -1,6 +1,6 @@
 This page describes the database structure of the GWAP Enabler. 
 The `gwap-enabler-db` database is a relational MySQL database and its data model is shown in the picture below. 
-The detailed documentation of each table and their fields is contained in [this file](tbc).
+The detailed documentation of each table and their fields is contained in [this file](https://github.com/STARS4ALL/gwap-enabler/blob/master/Db/gwap-enabler-db-description.pdf).
 
 The database is made of 13 tables, which belong to three main groups:
 * Game data: `resource`, `resource_has_topic` and `topic`; those tables contain the data linking problem information; they are filled according to the purpose of the specific GWAP built on top of the enabler.
